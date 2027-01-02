@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f63049;
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+    color: #111f35;
+}
+
+.container {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    height: 8vh;
+    background-color: #111f35;
+    color: white;
+}
+
+
+.kanankiri {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 24px;
+    margin-inline: 80px;
+    padding-block: 24px;
+    align-items: flex-start;
+    min-height: 92vh;
+}
+
+.kiri {
+    background-color: white;
+    padding: 24px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 640px;
+    box-shadow: 0 10px 25px rgba(17, 31, 53, 0.14);
+}
+
+.judulkiri {
+    border-bottom: 1px solid #d5dbe7;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+.judulkiri h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #111f35;
+}
+
+.judulkiri p {
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 4px;
+}
+
+.content-kiri {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.formno1,
+.formno2 {
+    background-color: #f4f7ff;
+    border: 1.5px solid #d7e0ff;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.labelkiri {
+    font-size: 17px;
+    font-weight: 700;
+    color: #111f35;
+}
+
+.judulform1 {
+    margin-bottom: 14px;
+}
+
+.judulform2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.form1 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.labelform1 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.formganda,
+.formganda2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.textarea1,
+.itemmenu,
+.daftar {
+    width: 100%;
+    padding: 9px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #111f35;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.textarea1:focus,
+.itemmenu:focus,
+.daftar:focus {
+    border-color: #7d1d33;
+    box-shadow: 0 0 0 3px rgba(125, 29, 51, 0.12);
+}
+
+textarea.textarea1 {
+    min-height: 70px;
+    resize: vertical;
+}
+
+#buttoncreate {
+    background-color: #7d1d33;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+#buttoncreate:hover {
+    background-color: #5e1526;
+}
+
+.daftar1 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.item-row {
+    display: grid;
+    grid-template-columns: 1fr 70px 120px;
+    gap: 10px;
+    padding: 8px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.formno3 {
+    margin-top: 2px;
+}
+
+.form3 {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 12px;
+}

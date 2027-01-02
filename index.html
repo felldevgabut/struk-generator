@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MyStruk</title>
     <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     
@@ -15,44 +18,60 @@
         </div>
        </nav>
 
-       <section class="kiri">
+       <main class="kanankiri">
+
+        <section class="kiri">
         <div class="judulkiri">
             <h2>Input Data / Detail Struk</h2>
+            <p>Masukan Detail Untuk Struk</p>
         </div>
 
         <div class="content-kiri">
-            <label class="labelkiri">Identitas Toko & Transaksi</label>
 
             <div class="formno1">
+                <div class="judulform1">
+                    <label class="labelkiri">Identitas Toko & Transaksi</label>
+                </div>
+                 
                 <form class="form1">
-                <label class="labelform1">Nama Toko / Bisnis</label>
-                <br>
-                <textarea class="textarea1"></textarea>
-                <br><br>
+                <div class="field">
+                    <label class="labelform1">Nama Toko / Bisnis</label>
+                    <input type="text" class="textarea1">
+                </div>
 
                 <div class="formganda">
-                    <label class="labelform1">Id Transaksi / No Struk</label><br>
-                    <textarea class="textarea1"></textarea><br>
+                    <div class="field">
+                        <label class="labelform1">Id Transaksi / No Struk</label>
+                        <input type="text" class="textarea1">
+                    </div>
 
-                    <label class="textarea1">Tanggal & Waktu</label><br>
+                    <div class="field">
+                        <label class="labelform1">Tanggal & Waktu</label>
+                        <input type="text" class="textarea1">
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label class="labelform1">Alamat Toko</label>
                     <textarea class="textarea1"></textarea>
-                </div><br>
-
-                <label class="labelform1">Alamat Toko</label><br>
-                <textarea class="textarea1"></textarea><br>
+                </div>
 
                 <div class="formganda2">
-                    <label class="labelform1">Kasir</label><br>
-                    <textarea class="textarea1"></textarea><br>
+                    <div class="field">
+                        <label class="labelform1">Kasir</label>
+                        <input type="text" class="textarea1">
+                    </div>
 
-                    <label class="labelform1">Metode Pembayaran</label><br>
-                    <select class="itemmenu">
-                        <option>Qris</option>
-                        <option>Dana</option>
-                        <option>Gopay</option>
-                        <option>ShoopePay</option>
-                        <option>Other</option>
-                    </select>
+                    <div class="field">
+                        <label class="labelform1">Metode Pembayaran</label>
+                        <select class="itemmenu">
+                            <option>Qris</option>
+                            <option>Dana</option>
+                            <option>Gopay</option>
+                            <option>ShoopePay</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
                 </div>
 
             </form>
@@ -62,18 +81,65 @@
                 
                 <div class="judulform2">
                     <label class="labelkiri">Daftar Item</label>
-                    <button id="buttoncreate">Tambah Item</button>
+                    <button type="button" id="buttoncreate">+ Tambah Item</button>
                 </div>
 
                 <form class="form2">
-                    <label class="labelform2"></label><br>
+                   <section class="daftar1">
+                    <div class="item-row">
+                        <input type="text" class="daftar" placeholder="Es MM">
+                        <input type="number" class="daftar" placeholder="2" min="1">
+                        <input type="number" class="daftar" placeholder="2000" min="500">
+                    </div>
+                    <div class="item-row">
+                        <input type="text" class="daftar" placeholder="Es MM">
+                        <input type="number" class="daftar" placeholder="2" min="1">
+                        <input type="number" class="daftar" placeholder="2000" min="500">
+                    </div>
+                    <div class="item-row">
+                        <input type="text" class="daftar" placeholder="Es MM">
+                        <input type="number" class="daftar" placeholder="2" min="1">
+                        <input type="number" class="daftar" placeholder="2000" min="500">
+                    </div>
+                   </section>
+                </form>
+            </div>
+
+            <div class="formno3">
+                <form class="form3">
+
+                    <div class="isiform3no1 field">
+                        <label class="labelform1">Nominal Bayar</label>
+                        <input type="number" class="daftar" placeholder="8000">
+                    </div>
+                    
+                    <div class="isiform3no2 field">
+                        <label class="labelform1">Catatan Kaki Struk</label>
+                        <input type="text" class="daftar" placeholder="Terima kasih sudah berbelanja">
+                    </div>
 
                 </form>
             </div>
-            
         </div>
-
        </section>
+
+       <section class="kanan" id="kanan">
+            <div class="judulkanan">
+                <h2>Preview Struk</h2>
+                <p>Tampilan akhir struk</p>
+            </div>
+
+            <div class="struk" id="struk">
+
+            </div>
+
+            <div class="unduh" id="unduh">
+                <button type="button" id="unduh">Unduh</button>
+            </div>
+       </section>
+
+       </main>
+       
 
     </div>
 
